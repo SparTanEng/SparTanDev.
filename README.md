@@ -24,8 +24,11 @@ C programs I wrote while learning programming at university. They cover input an
 Variables and input/output, arithmetic, if/else conditions, loops, nested loops.
 
 ## How to run
+
+```
 gcc "Area of a triangle.c" -o triangle
 ./triangle
+```
 
 Files ending in `.cbp` are Code::Blocks project files.
 
